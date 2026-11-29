@@ -1,0 +1,15 @@
+package com.test.run;
+
+import java.io.IOException;
+
+import com.aooplication.modules.Account;
+
+public class TestRun {
+	
+	public static void main(String[] args) throws IOException {
+		Account ac = new Account();
+		ac.getAccount();//login+ go inside AC
+		ac.accountTable();//AC table
+	}
+
+}
