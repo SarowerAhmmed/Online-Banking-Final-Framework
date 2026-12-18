@@ -70,5 +70,61 @@ public class StepDef {
 	@Then ("close all browser")
 	public void close_all_browser() {
 		driver.quit();
-	}
+	}//login step done
+	
+
+@Given("Open browser")
+public void open_browser() {
+    
+    
+}
+
+@When("Need Login with valid credential")
+public void need_login_with_valid_credential() {
+    
+    
+}
+
+@When("Go to Account page")
+public void go_to_account_page() {
+    
+    
+}
+
+@Then("Table display or not")
+public void table_display_or_not() {
+    
+    
+}
+
+@Then("Validate test data match with {string},{string},{string}")
+public void validate_test_data_match_with(String string, String string2, String string3) {
+    
+    
+}
+
+@Then("Validate test data not match with {string},{string},{string}")
+public void validate_test_data_not_match_with(String string, String string2, String string3) {
+    
+    
+}
+
+@Then("Detail staement display or not")
+public void detail_staement_display_or_not() {
+    
+    
+}
+
+@Then("Validate data match with {string},{string}")
+public void validate_data_match_with(String string, String string2) {
+    
+    
+}
+
+@Then("Validate data not match with {string},{string}")
+public void validate_data_not_match_with(String string, String string2) {
+    
+    
+}
+	
 }

@@ -11,7 +11,7 @@ And put user "<User>"
 And put password "<Password>"
 And click login btn
 Then user able to validate login success or fail based on "<User>" and "<Password>"
-Then close all browser
+And close all browser
 Examples:
 
 |User|Password|

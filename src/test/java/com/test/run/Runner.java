@@ -5,7 +5,7 @@ import io.cucumber.testng.CucumberOptions;
 
 @CucumberOptions(
 plugin = { "json:target/cucumber.json" }, // for report json
-features = { "./src/main/resources/LoginScenarioOutLine.feature"}, 
+features = { "./src/main/resources/Account.feature"}, 
 glue = { "com.cucumber.stepdef" }, 
 //tags = "@Regression", 
 dryRun = false, // check feature file good or not [true only before step def]
