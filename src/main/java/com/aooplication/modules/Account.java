@@ -75,11 +75,10 @@ public class Account extends Login {// extends = make relation -> inheritance
 	
 	//validation: Expected income =2000 & Expenses =330
 	SoftAssert sa = new SoftAssert();
-	sa.assertEquals(totalincome, 2000);//Actual,Expected ==> int,int
+	sa.assertEquals(totalincome, 2000);//Actual(app),Expected(req) ==> int,int
 	sa.assertEquals(totalexpences, 330);
 	sa.assertAll();
 	driver.quit();
 	}
-		
 
 }
