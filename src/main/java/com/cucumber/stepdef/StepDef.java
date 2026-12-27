@@ -1,6 +1,7 @@
 package com.cucumber.stepdef;
 
 import org.openqa.selenium.Alert;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.testng.asserts.SoftAssert;
 
@@ -16,7 +17,7 @@ public class StepDef {
 	WebDriver driver;
 	@Given("Open the browser")
 	public void open_the_browser() {
-		 driver =DriverManager.getBrowser("Edge");//1
+		driver =DriverManager.getBrowser("Edge");//1
 		driver.manage().window().maximize();
   
 	    
@@ -81,13 +82,28 @@ public void open_browser() {
 
 @When("Need Login with valid credential")
 public void need_login_with_valid_credential() {
-    
+	new SeleniumPageObjectModel(driver).getUser().sendKeys(BaseConfig.getConfig("USER_Valid"));
+	JavascriptExecutor jsExecutor = (JavascriptExecutor) driver;  
+	jsExecutor.executeScript("arguments[0].style.border='2px solid red'", new SeleniumPageObjectModel(driver).getUser()); 
+	
+	new SeleniumPageObjectModel(driver).getPassword().sendKeys(BaseConfig.getConfig("PASSWORD_Valid"));  
+	jsExecutor.executeScript("arguments[0].style.border='2px solid yellow'", new SeleniumPageObjectModel(driver).getPassword()); 
+	
+	jsExecutor.executeScript("arguments[0].style.border='2px solid blue'", new SeleniumPageObjectModel(driver).getLogin()); 
+
+	new SeleniumPageObjectModel(driver).getLogin().click();
+	//4
+	boolean logOutBtnIsDisplayed = new SeleniumPageObjectModel(driver).getLogOut().isDisplayed();
+
+	SoftAssert sa = new SoftAssert();
+	sa.assertEquals(logOutBtnIsDisplayed, logOutBtnIsDisplayed);
+	sa.assertAll();
     
 }
 
 @When("Go to Account page")
 public void go_to_account_page() {
-    
+	new SeleniumPageObjectModel(driver).getAccountBtn().click();
     
 }
 

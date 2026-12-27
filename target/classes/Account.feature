@@ -1,12 +1,13 @@
 @Function @Smoke @Regression
 Feature: Account function test
 Background:
-Given Open browser
+Given Open the browser
 And Go to application
 When Need Login with valid credential
 And Go to Account page
 
-#Account Table
+
+
 @Positive @TC_No
 Scenario Outline: As a user of smartech Online banking, validate account table
 
@@ -26,7 +27,7 @@ Examples:
 	|12345890|Adam  (Personal)| $13,000.00|
 	|09874321|Jhon Bussiness Acount|$6000.00|
 
-#Detail staement
+
 @Positive @TC_No
 Scenario Outline:As a user of smartech Online banking, validate Detail statements
 
@@ -45,6 +46,3 @@ Examples:
 |Income|Expenses|
 |4000|930|
 
-#Monthly Statements:
-
-#Yearly Statements:

@@ -7,9 +7,9 @@ import org.openqa.selenium.ie.InternetExplorerDriver;
 import org.openqa.selenium.safari.SafariDriver;
 
 public class DriverManager {
-	 
+	static WebDriver driver ;
 	public static WebDriver getBrowser(String browserName) {
-		WebDriver driver = null;
+		
 		if(browserName.equalsIgnoreCase("Chrome")) {//start
 			 driver = new ChromeDriver();
 		}//end
