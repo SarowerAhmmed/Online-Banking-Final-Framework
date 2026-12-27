@@ -142,5 +142,8 @@ public void validate_data_not_match_with(String string, String string2) {
     
     
 }
-	
+@Then ("close all browser")	
+public void closeBrowser() {
+	driver.quit();
+}
 }

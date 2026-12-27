@@ -42,6 +42,7 @@ Scenario Outline:As a user of smartech Online banking, validate Detail statement
 
 Then Detail staement display or not
 Then Validate data not match with "<Income>","<Expenses>"
+Then close all browser
 Examples:
 |Income|Expenses|
 |4000|930|
