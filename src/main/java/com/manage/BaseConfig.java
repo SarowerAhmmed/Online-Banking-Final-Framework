@@ -15,14 +15,19 @@ public class BaseConfig {
 		try {
 			fis = new FileInputStream(file);
 		} catch (FileNotFoundException e) {
+			// TODO Auto-generated catch block
 			e.printStackTrace();
 		}
+		
 		Properties pro = new Properties();
-		try {
-			pro.load(fis);
-		} catch (IOException e) {
-			e.printStackTrace();
-		}
+	
+			try {
+				pro.load(fis);
+			} catch (IOException e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
+	
 		
 		String value=pro.get(key).toString();//Object -> String = toString()
 		

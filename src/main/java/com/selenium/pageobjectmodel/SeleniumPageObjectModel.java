@@ -16,7 +16,7 @@ public class SeleniumPageObjectModel {
 	//Login page
 	@FindBy(xpath="//*[@id='username']")
 	private WebElement user;//1
-	@FindBy(xpath="//*[@id='password']")
+	@FindBy(xpath="//*[@i='password']")//id
 	private WebElement password;
 	@FindBy(xpath="//*[@type='submit']")
 	private WebElement login;

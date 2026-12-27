@@ -13,7 +13,7 @@ public class Account extends Login {// extends = make relation -> inheritance
 	WebDriver driver;
 	SeleniumPageObjectModel pom;
 	int a =10;
-	public void getAccount() {
+	public void getAccount() throws InterruptedException {
 		Login ac11 = new Account();// 2nd child= good (child & Parent go to mall = who pay)
 		driver = ac11.getLogin();
 		pom= new SeleniumPageObjectModel(driver);
